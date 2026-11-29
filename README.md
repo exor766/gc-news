@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.11.29 00:13:23 UTC`
-- **Активных событий в базе:** `25`
+- **Последнее обновление:** `2026.11.29 07:49:44 UTC`
+- **Активных событий в базе:** `42`
 
 ---
 
@@ -51,3 +51,20 @@
 | `2026.11.25 13:30` | **USD** | 🔴 High | Prelim GDP q/q |
 | `2026.11.25 13:30` | **USD** | 🟠 Medium | Prelim GDP Price Index q/q |
 | `2026.11.25 13:30` | **USD** | 🟠 Medium | Unemployment Claims |
+| `2026.11.29 10:15` | **ALL** | 🟠 Medium | OPEC-JMMC Meetings |
+| `2026.11.29 11:15` | **ALL** | 🟠 Medium | OPEC Meetings |
+| `2026.11.30 07:29` | **EUR** | 🟠 Medium | German Prelim CPI m/m |
+| `2026.11.30 14:30` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
+| `2026.11.30 16:30` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
+| `2026.12.01 10:00` | **EUR** | 🟠 Medium | Core CPI Flash Estimate y/y |
+| `2026.12.01 10:00` | **EUR** | 🟠 Medium | CPI Flash Estimate y/y |
+| `2026.12.01 15:00` | **USD** | 🟠 Medium | ISM Manufacturing PMI |
+| `2026.12.01 15:00` | **USD** | 🟠 Medium | JOLTS Job Openings |
+| `2026.12.02 08:40` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
+| `2026.12.03 09:00` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
+| `2026.12.03 15:00` | **USD** | 🟠 Medium | ISM Services PMI |
+| `2026.12.04 13:30` | **USD** | 🔴 High | Average Hourly Earnings m/m |
+| `2026.12.04 13:30` | **USD** | 🔴 High | Non-Farm Employment Change |
+| `2026.12.04 13:30` | **USD** | 🔴 High | Unemployment Rate |
+| `2026.12.04 15:00` | **USD** | 🟠 Medium | Prelim UoM Consumer Sentiment |
+| `2026.12.04 15:00` | **USD** | 🟠 Medium | Prelim UoM Inflation Expectations |
