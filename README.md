@@ -5,7 +5,7 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.11.30 15:57:56 UTC`
+- **Последнее обновление:** `2026.12.01 06:37:14 UTC`
 - **Активных событий в базе:** `42`
 
 ---
@@ -26,7 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.11.16 17:00` | **USD** | 🔴 High | Fed Chairman Warsh Speaks |
 | `2026.11.17 13:30` | **USD** | 🔴 High | Core Retail Sales m/m |
 | `2026.11.17 13:30` | **USD** | 🔴 High | Retail Sales m/m |
 | `2026.11.18 09:00` | **EUR** | 🟠 Medium | ECB Financial Stability Review |
@@ -53,6 +52,7 @@
 | `2026.11.25 13:30` | **USD** | 🟠 Medium | Unemployment Claims |
 | `2026.11.29 10:15` | **ALL** | 🟠 Medium | OPEC-JMMC Meetings |
 | `2026.11.29 11:15` | **ALL** | 🟠 Medium | OPEC Meetings |
+| `2026.11.29 11:15` | **EUR** | 🟠 Medium | Spanish Parliamentary Election |
 | `2026.11.30 07:29` | **EUR** | 🟠 Medium | German Prelim CPI m/m |
 | `2026.11.30 14:30` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
 | `2026.11.30 16:30` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |

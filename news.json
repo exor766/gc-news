@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026.11.30 15:57:56 UTC",
+  "updated_at": "2026.12.01 06:37:14 UTC",
   "count": 42,
   "events": [
-    {
-      "timestamp": 1794848400,
-      "time_utc": "2026.11.16 17:00",
-      "currency": "USD",
-      "impact": "High",
-      "title": "Fed Chairman Warsh Speaks"
-    },
     {
       "timestamp": 1794922200,
       "time_utc": "2026.11.17 13:30",
@@ -190,6 +183,13 @@
       "currency": "ALL",
       "impact": "Medium",
       "title": "OPEC Meetings"
+    },
+    {
+      "timestamp": 1795950900,
+      "time_utc": "2026.11.29 11:15",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "Spanish Parliamentary Election"
     },
     {
       "timestamp": 1796023740,
