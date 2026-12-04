@@ -1,28 +1,7 @@
 {
-  "updated_at": "2026.12.04 13:59:11 UTC",
-  "count": 32,
+  "updated_at": "2026.12.04 21:55:32 UTC",
+  "count": 29,
   "events": [
-    {
-      "timestamp": 1795186800,
-      "time_utc": "2026.11.20 15:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "Revised UoM Consumer Sentiment"
-    },
-    {
-      "timestamp": 1795186800,
-      "time_utc": "2026.11.20 15:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "Revised UoM Inflation Expectations"
-    },
-    {
-      "timestamp": 1795194000,
-      "time_utc": "2026.11.20 17:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "President Trump Speaks"
-    },
     {
       "timestamp": 1795421700,
       "time_utc": "2026.11.23 08:15",
