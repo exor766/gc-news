@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.03 03:38:24 UTC`
-- **Активных событий в базе:** `37`
+- **Последнее обновление:** `2026.12.04 04:58:16 UTC`
+- **Активных событий в базе:** `34`
 
 ---
 
@@ -26,9 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.11.19 13:30` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
-| `2026.11.19 13:30` | **USD** | 🟠 Medium | Philly Fed Manufacturing Index |
-| `2026.11.19 13:30` | **USD** | 🟠 Medium | Unemployment Claims |
 | `2026.11.20 08:15` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
 | `2026.11.20 13:25` | **USD** | 🟠 Medium | FOMC Member Waller Speaks |
 | `2026.11.20 15:00` | **USD** | 🟠 Medium | Revised UoM Consumer Sentiment |
