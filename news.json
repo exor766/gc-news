@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026.12.04 04:58:16 UTC",
-  "count": 34,
+  "updated_at": "2026.12.04 13:59:11 UTC",
+  "count": 32,
   "events": [
-    {
-      "timestamp": 1795162500,
-      "time_utc": "2026.11.20 08:15",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "ECB President Lagarde Speaks"
-    },
-    {
-      "timestamp": 1795181100,
-      "time_utc": "2026.11.20 13:25",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "FOMC Member Waller Speaks"
-    },
     {
       "timestamp": 1795186800,
       "time_utc": "2026.11.20 15:00",
