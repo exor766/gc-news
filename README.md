@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.06 02:03:40 UTC`
-- **Активных событий в базе:** `29`
+- **Последнее обновление:** `2026.12.06 10:42:15 UTC`
+- **Активных событий в базе:** `40`
 
 ---
 
@@ -55,3 +55,14 @@
 | `2026.12.04 13:30` | **USD** | 🔴 High | Unemployment Rate |
 | `2026.12.04 15:00` | **USD** | 🟠 Medium | Prelim UoM Consumer Sentiment |
 | `2026.12.04 15:00` | **USD** | 🟠 Medium | Prelim UoM Inflation Expectations |
+| `2026.12.07 13:30` | **EUR** | 🔴 High | ECB President-Designate Hernandez de Cos Speaks |
+| `2026.12.09 09:10` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
+| `2026.12.09 19:00` | **USD** | 🔴 High | Federal Funds Rate |
+| `2026.12.09 19:00` | **USD** | 🔴 High | FOMC Economic Projections |
+| `2026.12.09 19:00` | **USD** | 🔴 High | FOMC Statement |
+| `2026.12.09 19:30` | **USD** | 🔴 High | FOMC Press Conference |
+| `2026.12.10 13:30` | **USD** | 🔴 High | Core CPI m/m |
+| `2026.12.10 13:30` | **USD** | 🔴 High | Core CPI y/y |
+| `2026.12.10 13:30` | **USD** | 🔴 High | CPI m/m |
+| `2026.12.10 13:30` | **USD** | 🔴 High | CPI y/y |
+| `2026.12.11 19:00` | **USD** | 🟠 Medium | FOMC Member Waller Speaks |

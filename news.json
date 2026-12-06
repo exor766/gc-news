@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026.12.06 02:03:40 UTC",
-  "count": 29,
+  "updated_at": "2026.12.06 10:42:15 UTC",
+  "count": 40,
   "events": [
     {
       "timestamp": 1795421700,
@@ -204,6 +204,83 @@
       "currency": "USD",
       "impact": "Medium",
       "title": "Prelim UoM Inflation Expectations"
+    },
+    {
+      "timestamp": 1796650200,
+      "time_utc": "2026.12.07 13:30",
+      "currency": "EUR",
+      "impact": "High",
+      "title": "ECB President-Designate Hernandez de Cos Speaks"
+    },
+    {
+      "timestamp": 1796807400,
+      "time_utc": "2026.12.09 09:10",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks"
+    },
+    {
+      "timestamp": 1796842800,
+      "time_utc": "2026.12.09 19:00",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Federal Funds Rate"
+    },
+    {
+      "timestamp": 1796842800,
+      "time_utc": "2026.12.09 19:00",
+      "currency": "USD",
+      "impact": "High",
+      "title": "FOMC Economic Projections"
+    },
+    {
+      "timestamp": 1796842800,
+      "time_utc": "2026.12.09 19:00",
+      "currency": "USD",
+      "impact": "High",
+      "title": "FOMC Statement"
+    },
+    {
+      "timestamp": 1796844600,
+      "time_utc": "2026.12.09 19:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "FOMC Press Conference"
+    },
+    {
+      "timestamp": 1796909400,
+      "time_utc": "2026.12.10 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Core CPI m/m"
+    },
+    {
+      "timestamp": 1796909400,
+      "time_utc": "2026.12.10 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Core CPI y/y"
+    },
+    {
+      "timestamp": 1796909400,
+      "time_utc": "2026.12.10 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "CPI m/m"
+    },
+    {
+      "timestamp": 1796909400,
+      "time_utc": "2026.12.10 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "CPI y/y"
+    },
+    {
+      "timestamp": 1797015600,
+      "time_utc": "2026.12.11 19:00",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "FOMC Member Waller Speaks"
     }
   ]
 }
