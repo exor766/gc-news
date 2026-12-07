@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.07 01:23:28 UTC`
-- **Активных событий в базе:** `40`
+- **Последнее обновление:** `2026.12.07 10:15:51 UTC`
+- **Активных событий в базе:** `36`
 
 ---
 
@@ -26,10 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.11.23 08:15` | **EUR** | 🟠 Medium | French Flash Manufacturing PMI |
-| `2026.11.23 08:15` | **EUR** | 🟠 Medium | French Flash Services PMI |
-| `2026.11.23 08:30` | **EUR** | 🟠 Medium | German Flash Manufacturing PMI |
-| `2026.11.23 08:30` | **EUR** | 🟠 Medium | German Flash Services PMI |
 | `2026.11.23 14:45` | **USD** | 🟠 Medium | Flash Manufacturing PMI |
 | `2026.11.23 14:45` | **USD** | 🟠 Medium | Flash Services PMI |
 | `2026.11.24 15:00` | **USD** | 🟠 Medium | CB Consumer Confidence |
