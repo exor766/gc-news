@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026.12.08 10:21:48 UTC",
+  "updated_at": "2026.12.08 21:59:56 UTC",
   "count": 34,
   "events": [
-    {
-      "timestamp": 1795532400,
-      "time_utc": "2026.11.24 15:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "CB Consumer Confidence"
-    },
     {
       "timestamp": 1795613400,
       "time_utc": "2026.11.25 13:30",
@@ -169,6 +162,13 @@
       "currency": "EUR",
       "impact": "High",
       "title": "ECB President-Designate Hernandez de Cos Speaks"
+    },
+    {
+      "timestamp": 1796740200,
+      "time_utc": "2026.12.08 14:30",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Treasury Sec Bessent Speaks"
     },
     {
       "timestamp": 1796807400,

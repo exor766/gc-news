@@ -5,7 +5,7 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.08 10:21:48 UTC`
+- **Последнее обновление:** `2026.12.08 21:59:56 UTC`
 - **Активных событий в базе:** `34`
 
 ---
@@ -26,7 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.11.24 15:00` | **USD** | 🟠 Medium | CB Consumer Confidence |
 | `2026.11.25 13:30` | **USD** | 🔴 High | Core PCE Price Index m/m |
 | `2026.11.25 13:30` | **USD** | 🔴 High | Prelim GDP q/q |
 | `2026.11.25 13:30` | **USD** | 🟠 Medium | Prelim GDP Price Index q/q |
@@ -50,6 +49,7 @@
 | `2026.12.04 15:00` | **USD** | 🟠 Medium | Prelim UoM Consumer Sentiment |
 | `2026.12.04 15:00` | **USD** | 🟠 Medium | Prelim UoM Inflation Expectations |
 | `2026.12.07 13:30` | **EUR** | 🔴 High | ECB President-Designate Hernandez de Cos Speaks |
+| `2026.12.08 14:30` | **USD** | 🟠 Medium | Treasury Sec Bessent Speaks |
 | `2026.12.09 09:10` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
 | `2026.12.09 19:00` | **USD** | 🔴 High | Federal Funds Rate |
 | `2026.12.09 19:00` | **USD** | 🔴 High | FOMC Economic Projections |
