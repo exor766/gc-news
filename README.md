@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.09 06:36:17 UTC`
-- **Активных событий в базе:** `34`
+- **Последнее обновление:** `2026.12.09 22:04:30 UTC`
+- **Активных событий в базе:** `30`
 
 ---
 
@@ -26,10 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.11.25 13:30` | **USD** | 🔴 High | Core PCE Price Index m/m |
-| `2026.11.25 13:30` | **USD** | 🔴 High | Prelim GDP q/q |
-| `2026.11.25 13:30` | **USD** | 🟠 Medium | Prelim GDP Price Index q/q |
-| `2026.11.25 13:30` | **USD** | 🟠 Medium | Unemployment Claims |
 | `2026.11.29 10:15` | **ALL** | 🟠 Medium | OPEC-JMMC Meetings |
 | `2026.11.29 11:15` | **ALL** | 🟠 Medium | OPEC Meetings |
 | `2026.11.29 11:15` | **EUR** | 🟠 Medium | Spanish Parliamentary Election |

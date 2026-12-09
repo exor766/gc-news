@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026.12.09 06:36:17 UTC",
-  "count": 34,
+  "updated_at": "2026.12.09 22:04:30 UTC",
+  "count": 30,
   "events": [
-    {
-      "timestamp": 1795613400,
-      "time_utc": "2026.11.25 13:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "Core PCE Price Index m/m"
-    },
-    {
-      "timestamp": 1795613400,
-      "time_utc": "2026.11.25 13:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "Prelim GDP q/q"
-    },
-    {
-      "timestamp": 1795613400,
-      "time_utc": "2026.11.25 13:30",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "Prelim GDP Price Index q/q"
-    },
-    {
-      "timestamp": 1795613400,
-      "time_utc": "2026.11.25 13:30",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "Unemployment Claims"
-    },
     {
       "timestamp": 1795947300,
       "time_utc": "2026.11.29 10:15",

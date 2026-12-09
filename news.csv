@@ -1,8 +1,4 @@
 # timestamp;time_utc;currency;impact;title
-1795613400;2026.11.25 13:30;USD;High;Core PCE Price Index m/m
-1795613400;2026.11.25 13:30;USD;High;Prelim GDP q/q
-1795613400;2026.11.25 13:30;USD;Medium;Prelim GDP Price Index q/q
-1795613400;2026.11.25 13:30;USD;Medium;Unemployment Claims
 1795947300;2026.11.29 10:15;ALL;Medium;OPEC-JMMC Meetings
 1795950900;2026.11.29 11:15;ALL;Medium;OPEC Meetings
 1795950900;2026.11.29 11:15;EUR;Medium;Spanish Parliamentary Election
