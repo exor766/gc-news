@@ -5,7 +5,7 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.11 21:13:23 UTC`
+- **Последнее обновление:** `2026.12.12 11:19:45 UTC`
 - **Активных событий в базе:** `30`
 
 ---
