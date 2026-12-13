@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.13 03:06:31 UTC`
-- **Активных событий в базе:** `30`
+- **Последнее обновление:** `2026.12.13 18:12:50 UTC`
+- **Активных событий в базе:** `43`
 
 ---
 
@@ -26,9 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.11.29 10:15` | **ALL** | 🟠 Medium | OPEC-JMMC Meetings |
-| `2026.11.29 11:15` | **ALL** | 🟠 Medium | OPEC Meetings |
-| `2026.11.29 11:15` | **EUR** | 🟠 Medium | Spanish Parliamentary Election |
 | `2026.11.30 07:29` | **EUR** | 🟠 Medium | German Prelim CPI m/m |
 | `2026.11.30 14:30` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
 | `2026.11.30 16:30` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
@@ -56,3 +53,19 @@
 | `2026.12.10 13:30` | **USD** | 🔴 High | CPI m/m |
 | `2026.12.10 13:30` | **USD** | 🔴 High | CPI y/y |
 | `2026.12.11 19:00` | **USD** | 🟠 Medium | FOMC Member Waller Speaks |
+| `2026.12.15 13:30` | **USD** | 🔴 High | Core PPI m/m |
+| `2026.12.15 13:30` | **USD** | 🔴 High | PPI m/m |
+| `2026.12.16 08:15` | **EUR** | 🟠 Medium | French Flash Manufacturing PMI |
+| `2026.12.16 08:15` | **EUR** | 🟠 Medium | French Flash Services PMI |
+| `2026.12.16 08:30` | **EUR** | 🟠 Medium | German Flash Manufacturing PMI |
+| `2026.12.16 08:30` | **EUR** | 🟠 Medium | German Flash Services PMI |
+| `2026.12.16 13:30` | **USD** | 🔴 High | Core Retail Sales m/m |
+| `2026.12.16 13:30` | **USD** | 🔴 High | Retail Sales m/m |
+| `2026.12.17 11:15` | **EUR** | 🟠 Medium | EU Economic Summit |
+| `2026.12.17 13:15` | **EUR** | 🔴 High | Main Refinancing Rate |
+| `2026.12.17 13:15` | **EUR** | 🔴 High | Monetary Policy Statement |
+| `2026.12.17 13:30` | **USD** | 🟠 Medium | Philly Fed Manufacturing Index |
+| `2026.12.17 13:45` | **EUR** | 🔴 High | ECB Press Conference |
+| `2026.12.18 11:15` | **EUR** | 🟠 Medium | EU Economic Summit |
+| `2026.12.18 15:00` | **USD** | 🟠 Medium | Revised UoM Consumer Sentiment |
+| `2026.12.18 15:00` | **USD** | 🟠 Medium | Revised UoM Inflation Expectations |

@@ -1,28 +1,7 @@
 {
-  "updated_at": "2026.12.13 03:06:31 UTC",
-  "count": 30,
+  "updated_at": "2026.12.13 18:12:50 UTC",
+  "count": 43,
   "events": [
-    {
-      "timestamp": 1795947300,
-      "time_utc": "2026.11.29 10:15",
-      "currency": "ALL",
-      "impact": "Medium",
-      "title": "OPEC-JMMC Meetings"
-    },
-    {
-      "timestamp": 1795950900,
-      "time_utc": "2026.11.29 11:15",
-      "currency": "ALL",
-      "impact": "Medium",
-      "title": "OPEC Meetings"
-    },
-    {
-      "timestamp": 1795950900,
-      "time_utc": "2026.11.29 11:15",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "Spanish Parliamentary Election"
-    },
     {
       "timestamp": 1796023740,
       "time_utc": "2026.11.30 07:29",
@@ -211,6 +190,118 @@
       "currency": "USD",
       "impact": "Medium",
       "title": "FOMC Member Waller Speaks"
+    },
+    {
+      "timestamp": 1797341400,
+      "time_utc": "2026.12.15 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Core PPI m/m"
+    },
+    {
+      "timestamp": 1797341400,
+      "time_utc": "2026.12.15 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "PPI m/m"
+    },
+    {
+      "timestamp": 1797408900,
+      "time_utc": "2026.12.16 08:15",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "French Flash Manufacturing PMI"
+    },
+    {
+      "timestamp": 1797408900,
+      "time_utc": "2026.12.16 08:15",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "French Flash Services PMI"
+    },
+    {
+      "timestamp": 1797409800,
+      "time_utc": "2026.12.16 08:30",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "German Flash Manufacturing PMI"
+    },
+    {
+      "timestamp": 1797409800,
+      "time_utc": "2026.12.16 08:30",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "German Flash Services PMI"
+    },
+    {
+      "timestamp": 1797427800,
+      "time_utc": "2026.12.16 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Core Retail Sales m/m"
+    },
+    {
+      "timestamp": 1797427800,
+      "time_utc": "2026.12.16 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Retail Sales m/m"
+    },
+    {
+      "timestamp": 1797506100,
+      "time_utc": "2026.12.17 11:15",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "EU Economic Summit"
+    },
+    {
+      "timestamp": 1797513300,
+      "time_utc": "2026.12.17 13:15",
+      "currency": "EUR",
+      "impact": "High",
+      "title": "Main Refinancing Rate"
+    },
+    {
+      "timestamp": 1797513300,
+      "time_utc": "2026.12.17 13:15",
+      "currency": "EUR",
+      "impact": "High",
+      "title": "Monetary Policy Statement"
+    },
+    {
+      "timestamp": 1797514200,
+      "time_utc": "2026.12.17 13:30",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Philly Fed Manufacturing Index"
+    },
+    {
+      "timestamp": 1797515100,
+      "time_utc": "2026.12.17 13:45",
+      "currency": "EUR",
+      "impact": "High",
+      "title": "ECB Press Conference"
+    },
+    {
+      "timestamp": 1797592500,
+      "time_utc": "2026.12.18 11:15",
+      "currency": "EUR",
+      "impact": "Medium",
+      "title": "EU Economic Summit"
+    },
+    {
+      "timestamp": 1797606000,
+      "time_utc": "2026.12.18 15:00",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Revised UoM Consumer Sentiment"
+    },
+    {
+      "timestamp": 1797606000,
+      "time_utc": "2026.12.18 15:00",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Revised UoM Inflation Expectations"
     }
   ]
 }
