@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026.12.16 01:28:22 UTC",
-  "count": 36,
+  "updated_at": "2026.12.16 12:49:59 UTC",
+  "count": 35,
   "events": [
-    {
-      "timestamp": 1796200800,
-      "time_utc": "2026.12.02 08:40",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "ECB President Lagarde Speaks"
-    },
     {
       "timestamp": 1796288400,
       "time_utc": "2026.12.03 09:00",

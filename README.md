@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.16 01:28:22 UTC`
-- **Активных событий в базе:** `36`
+- **Последнее обновление:** `2026.12.16 12:49:59 UTC`
+- **Активных событий в базе:** `35`
 
 ---
 
@@ -26,7 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.12.02 08:40` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
 | `2026.12.03 09:00` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
 | `2026.12.03 15:00` | **USD** | 🟠 Medium | ISM Services PMI |
 | `2026.12.04 13:30` | **USD** | 🔴 High | Average Hourly Earnings m/m |
