@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026.12.15 05:28:32 UTC",
-  "count": 40,
+  "updated_at": "2026.12.16 01:28:22 UTC",
+  "count": 36,
   "events": [
-    {
-      "timestamp": 1796119200,
-      "time_utc": "2026.12.01 10:00",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "Core CPI Flash Estimate y/y"
-    },
-    {
-      "timestamp": 1796119200,
-      "time_utc": "2026.12.01 10:00",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "CPI Flash Estimate y/y"
-    },
-    {
-      "timestamp": 1796137200,
-      "time_utc": "2026.12.01 15:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "ISM Manufacturing PMI"
-    },
-    {
-      "timestamp": 1796137200,
-      "time_utc": "2026.12.01 15:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "JOLTS Job Openings"
-    },
     {
       "timestamp": 1796200800,
       "time_utc": "2026.12.02 08:40",
