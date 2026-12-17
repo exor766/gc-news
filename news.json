@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026.12.17 08:43:09 UTC",
-  "count": 35,
+  "updated_at": "2026.12.17 15:37:25 UTC",
+  "count": 33,
   "events": [
-    {
-      "timestamp": 1796288400,
-      "time_utc": "2026.12.03 09:00",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "ECB President Lagarde Speaks"
-    },
-    {
-      "timestamp": 1796310000,
-      "time_utc": "2026.12.03 15:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "ISM Services PMI"
-    },
     {
       "timestamp": 1796391000,
       "time_utc": "2026.12.04 13:30",
