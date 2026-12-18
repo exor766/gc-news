@@ -1,9 +1,4 @@
 # timestamp;time_utc;currency;impact;title
-1796391000;2026.12.04 13:30;USD;High;Average Hourly Earnings m/m
-1796391000;2026.12.04 13:30;USD;High;Non-Farm Employment Change
-1796391000;2026.12.04 13:30;USD;High;Unemployment Rate
-1796396400;2026.12.04 15:00;USD;Medium;Prelim UoM Consumer Sentiment
-1796396400;2026.12.04 15:00;USD;Medium;Prelim UoM Inflation Expectations
 1796650200;2026.12.07 13:30;EUR;High;ECB President-Designate Hernandez de Cos Speaks
 1796740200;2026.12.08 14:30;USD;Medium;Treasury Sec Bessent Speaks
 1796807400;2026.12.09 09:10;EUR;Medium;ECB President Lagarde Speaks

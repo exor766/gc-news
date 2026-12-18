@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.18 10:27:19 UTC`
-- **Активных событий в базе:** `33`
+- **Последнее обновление:** `2026.12.18 16:27:43 UTC`
+- **Активных событий в базе:** `28`
 
 ---
 
@@ -26,11 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.12.04 13:30` | **USD** | 🔴 High | Average Hourly Earnings m/m |
-| `2026.12.04 13:30` | **USD** | 🔴 High | Non-Farm Employment Change |
-| `2026.12.04 13:30` | **USD** | 🔴 High | Unemployment Rate |
-| `2026.12.04 15:00` | **USD** | 🟠 Medium | Prelim UoM Consumer Sentiment |
-| `2026.12.04 15:00` | **USD** | 🟠 Medium | Prelim UoM Inflation Expectations |
 | `2026.12.07 13:30` | **EUR** | 🔴 High | ECB President-Designate Hernandez de Cos Speaks |
 | `2026.12.08 14:30` | **USD** | 🟠 Medium | Treasury Sec Bessent Speaks |
 | `2026.12.09 09:10` | **EUR** | 🟠 Medium | ECB President Lagarde Speaks |
