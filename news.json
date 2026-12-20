@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026.12.20 02:07:28 UTC",
-  "count": 28,
+  "updated_at": "2026.12.20 08:35:08 UTC",
+  "count": 32,
   "events": [
     {
       "timestamp": 1796650200,
@@ -197,6 +197,34 @@
       "currency": "USD",
       "impact": "Medium",
       "title": "Revised UoM Inflation Expectations"
+    },
+    {
+      "timestamp": 1797951600,
+      "time_utc": "2026.12.22 15:00",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "CB Consumer Confidence"
+    },
+    {
+      "timestamp": 1798032600,
+      "time_utc": "2026.12.23 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Core PCE Price Index m/m"
+    },
+    {
+      "timestamp": 1798032600,
+      "time_utc": "2026.12.23 13:30",
+      "currency": "USD",
+      "impact": "High",
+      "title": "Final GDP q/q"
+    },
+    {
+      "timestamp": 1798032600,
+      "time_utc": "2026.12.23 13:30",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "Final GDP Price Index q/q"
     }
   ]
 }
