@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026.12.21 08:25:17 UTC",
-  "count": 32,
+  "updated_at": "2026.12.21 18:05:59 UTC",
+  "count": 31,
   "events": [
-    {
-      "timestamp": 1796650200,
-      "time_utc": "2026.12.07 13:30",
-      "currency": "EUR",
-      "impact": "High",
-      "title": "ECB President-Designate Hernandez de Cos Speaks"
-    },
     {
       "timestamp": 1796740200,
       "time_utc": "2026.12.08 14:30",
