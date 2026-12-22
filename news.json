@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026.12.22 07:20:58 UTC",
-  "count": 31,
+  "updated_at": "2026.12.22 15:13:07 UTC",
+  "count": 30,
   "events": [
-    {
-      "timestamp": 1796740200,
-      "time_utc": "2026.12.08 14:30",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "Treasury Sec Bessent Speaks"
-    },
     {
       "timestamp": 1796807400,
       "time_utc": "2026.12.09 09:10",
