@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.23 15:30:55 UTC`
-- **Активных событий в базе:** `29`
+- **Последнее обновление:** `2026.12.23 21:04:30 UTC`
+- **Активных событий в базе:** `25`
 
 ---
 
@@ -26,10 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.12.09 19:00` | **USD** | 🔴 High | Federal Funds Rate |
-| `2026.12.09 19:00` | **USD** | 🔴 High | FOMC Economic Projections |
-| `2026.12.09 19:00` | **USD** | 🔴 High | FOMC Statement |
-| `2026.12.09 19:30` | **USD** | 🔴 High | FOMC Press Conference |
 | `2026.12.10 13:30` | **USD** | 🔴 High | Core CPI m/m |
 | `2026.12.10 13:30` | **USD** | 🔴 High | Core CPI y/y |
 | `2026.12.10 13:30` | **USD** | 🔴 High | CPI m/m |

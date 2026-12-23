@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026.12.23 15:30:55 UTC",
-  "count": 29,
+  "updated_at": "2026.12.23 21:04:30 UTC",
+  "count": 25,
   "events": [
-    {
-      "timestamp": 1796842800,
-      "time_utc": "2026.12.09 19:00",
-      "currency": "USD",
-      "impact": "High",
-      "title": "Federal Funds Rate"
-    },
-    {
-      "timestamp": 1796842800,
-      "time_utc": "2026.12.09 19:00",
-      "currency": "USD",
-      "impact": "High",
-      "title": "FOMC Economic Projections"
-    },
-    {
-      "timestamp": 1796842800,
-      "time_utc": "2026.12.09 19:00",
-      "currency": "USD",
-      "impact": "High",
-      "title": "FOMC Statement"
-    },
-    {
-      "timestamp": 1796844600,
-      "time_utc": "2026.12.09 19:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "FOMC Press Conference"
-    },
     {
       "timestamp": 1796909400,
       "time_utc": "2026.12.10 13:30",
