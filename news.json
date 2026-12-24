@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026.12.24 08:19:22 UTC",
-  "count": 25,
+  "updated_at": "2026.12.24 15:49:34 UTC",
+  "count": 21,
   "events": [
-    {
-      "timestamp": 1796909400,
-      "time_utc": "2026.12.10 13:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "Core CPI m/m"
-    },
-    {
-      "timestamp": 1796909400,
-      "time_utc": "2026.12.10 13:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "Core CPI y/y"
-    },
-    {
-      "timestamp": 1796909400,
-      "time_utc": "2026.12.10 13:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "CPI m/m"
-    },
-    {
-      "timestamp": 1796909400,
-      "time_utc": "2026.12.10 13:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "CPI y/y"
-    },
     {
       "timestamp": 1797015600,
       "time_utc": "2026.12.11 19:00",
