@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026.12.25 16:14:39 UTC",
-  "count": 21,
+  "updated_at": "2026.12.25 21:26:06 UTC",
+  "count": 20,
   "events": [
-    {
-      "timestamp": 1797015600,
-      "time_utc": "2026.12.11 19:00",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "FOMC Member Waller Speaks"
-    },
     {
       "timestamp": 1797341400,
       "time_utc": "2026.12.15 13:30",

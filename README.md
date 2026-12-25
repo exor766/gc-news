@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.25 16:14:39 UTC`
-- **Активных событий в базе:** `21`
+- **Последнее обновление:** `2026.12.25 21:26:06 UTC`
+- **Активных событий в базе:** `20`
 
 ---
 
@@ -26,7 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.12.11 19:00` | **USD** | 🟠 Medium | FOMC Member Waller Speaks |
 | `2026.12.15 13:30` | **USD** | 🔴 High | Core PPI m/m |
 | `2026.12.15 13:30` | **USD** | 🔴 High | PPI m/m |
 | `2026.12.16 08:15` | **EUR** | 🟠 Medium | French Flash Manufacturing PMI |
