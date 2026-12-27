@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2026.12.27 02:17:09 UTC`
-- **Активных событий в базе:** `20`
+- **Последнее обновление:** `2026.12.27 09:12:31 UTC`
+- **Активных событий в базе:** `21`
 
 ---
 
@@ -46,3 +46,4 @@
 | `2026.12.23 13:30` | **USD** | 🔴 High | Core PCE Price Index m/m |
 | `2026.12.23 13:30` | **USD** | 🔴 High | Final GDP q/q |
 | `2026.12.23 13:30` | **USD** | 🟠 Medium | Final GDP Price Index q/q |
+| `2026.12.30 19:00` | **USD** | 🔴 High | FOMC Meeting Minutes |

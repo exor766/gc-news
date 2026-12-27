@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026.12.27 02:17:09 UTC",
-  "count": 20,
+  "updated_at": "2026.12.27 09:12:31 UTC",
+  "count": 21,
   "events": [
     {
       "timestamp": 1797341400,
@@ -141,6 +141,13 @@
       "currency": "USD",
       "impact": "Medium",
       "title": "Final GDP Price Index q/q"
+    },
+    {
+      "timestamp": 1798657200,
+      "time_utc": "2026.12.30 19:00",
+      "currency": "USD",
+      "impact": "High",
+      "title": "FOMC Meeting Minutes"
     }
   ]
 }
