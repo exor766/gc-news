@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026.12.28 07:44:00 UTC",
-  "count": 21,
+  "updated_at": "2026.12.28 18:34:44 UTC",
+  "count": 22,
   "events": [
     {
       "timestamp": 1797341400,
@@ -141,6 +141,13 @@
       "currency": "USD",
       "impact": "Medium",
       "title": "Final GDP Price Index q/q"
+    },
+    {
+      "timestamp": 1798468200,
+      "time_utc": "2026.12.28 14:30",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "President Trump Speaks"
     },
     {
       "timestamp": 1798657200,
