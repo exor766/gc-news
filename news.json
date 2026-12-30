@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026.12.30 11:33:54 UTC",
-  "count": 16,
+  "updated_at": "2026.12.30 19:03:29 UTC",
+  "count": 14,
   "events": [
-    {
-      "timestamp": 1797427800,
-      "time_utc": "2026.12.16 13:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "Core Retail Sales m/m"
-    },
-    {
-      "timestamp": 1797427800,
-      "time_utc": "2026.12.16 13:30",
-      "currency": "USD",
-      "impact": "High",
-      "title": "Retail Sales m/m"
-    },
     {
       "timestamp": 1797506100,
       "time_utc": "2026.12.17 11:15",
