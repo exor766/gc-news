@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026.12.30 03:37:45 UTC",
-  "count": 20,
+  "updated_at": "2026.12.30 11:33:54 UTC",
+  "count": 16,
   "events": [
-    {
-      "timestamp": 1797408900,
-      "time_utc": "2026.12.16 08:15",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "French Flash Manufacturing PMI"
-    },
-    {
-      "timestamp": 1797408900,
-      "time_utc": "2026.12.16 08:15",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "French Flash Services PMI"
-    },
-    {
-      "timestamp": 1797409800,
-      "time_utc": "2026.12.16 08:30",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "German Flash Manufacturing PMI"
-    },
-    {
-      "timestamp": 1797409800,
-      "time_utc": "2026.12.16 08:30",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "German Flash Services PMI"
-    },
     {
       "timestamp": 1797427800,
       "time_utc": "2026.12.16 13:30",
