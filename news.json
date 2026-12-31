@@ -1,42 +1,7 @@
 {
-  "updated_at": "2026.12.31 07:41:58 UTC",
-  "count": 14,
+  "updated_at": "2026.12.31 15:59:10 UTC",
+  "count": 9,
   "events": [
-    {
-      "timestamp": 1797506100,
-      "time_utc": "2026.12.17 11:15",
-      "currency": "EUR",
-      "impact": "Medium",
-      "title": "EU Economic Summit"
-    },
-    {
-      "timestamp": 1797513300,
-      "time_utc": "2026.12.17 13:15",
-      "currency": "EUR",
-      "impact": "High",
-      "title": "Main Refinancing Rate"
-    },
-    {
-      "timestamp": 1797513300,
-      "time_utc": "2026.12.17 13:15",
-      "currency": "EUR",
-      "impact": "High",
-      "title": "Monetary Policy Statement"
-    },
-    {
-      "timestamp": 1797514200,
-      "time_utc": "2026.12.17 13:30",
-      "currency": "USD",
-      "impact": "Medium",
-      "title": "Philly Fed Manufacturing Index"
-    },
-    {
-      "timestamp": 1797515100,
-      "time_utc": "2026.12.17 13:45",
-      "currency": "EUR",
-      "impact": "High",
-      "title": "ECB Press Conference"
-    },
     {
       "timestamp": 1797592500,
       "time_utc": "2026.12.18 11:15",
