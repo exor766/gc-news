@@ -5,8 +5,8 @@
 
 - **JSON Feed:** `https://raw.githubusercontent.com/exor766/gc-news/main/news.json`
 - **CSV Feed (Рекомендуется для MT4):** `https://raw.githubusercontent.com/exor766/gc-news/main/news.csv`
-- **Последнее обновление:** `2027.01.01 10:04:20 UTC`
-- **Активных событий в базе:** `9`
+- **Последнее обновление:** `2027.01.01 18:24:41 UTC`
+- **Активных событий в базе:** `6`
 
 ---
 
@@ -26,9 +26,6 @@
 
 | Время (UTC) | Валюта | Важность | Событие |
 |---|---|---|---|
-| `2026.12.18 11:15` | **EUR** | 🟠 Medium | EU Economic Summit |
-| `2026.12.18 15:00` | **USD** | 🟠 Medium | Revised UoM Consumer Sentiment |
-| `2026.12.18 15:00` | **USD** | 🟠 Medium | Revised UoM Inflation Expectations |
 | `2026.12.22 15:00` | **USD** | 🟠 Medium | CB Consumer Confidence |
 | `2026.12.23 13:30` | **USD** | 🔴 High | Core PCE Price Index m/m |
 | `2026.12.23 13:30` | **USD** | 🔴 High | Final GDP q/q |
