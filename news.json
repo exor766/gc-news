@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027.01.01 23:57:21 UTC",
-  "count": 6,
+  "updated_at": "2027.01.02 05:34:04 UTC",
+  "count": 7,
   "events": [
     {
       "timestamp": 1797951600,
@@ -43,6 +43,13 @@
       "currency": "USD",
       "impact": "High",
       "title": "FOMC Meeting Minutes"
+    },
+    {
+      "timestamp": 1798898400,
+      "time_utc": "2027.01.02 14:00",
+      "currency": "USD",
+      "impact": "Medium",
+      "title": "President Trump Speaks"
     }
   ]
 }
